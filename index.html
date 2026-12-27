@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aaron's night desk</title>
+<meta name="description" content="Aaron Mecate's portfolio, set on a desk at night in 3D: four browser games, tools and automations, and a black cat you can pet.">
+<meta property="og:title" content="Aaron's night desk">
+<meta property="og:description" content="Turn on the light. Pick something up. Pet the cat.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aaron-devx.github.io/night-desk/">
+<meta property="og:image" content="https://aaron-devx.github.io/night-desk/docs/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0908">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="dark">
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header id="top">
+  <a id="home" href="#desk">Aaron Mecate</a>
+  <div class="tools">
+    <button id="sound" type="button" aria-pressed="true">Sound on</button>
+    <a href="https://aaronmecate.me/">Classic view</a>
+  </div>
+</header>
+
+<main id="intro">
+  <h1>Aaron Mecate</h1>
+  <p>I build websites, automations and games. This is my desk.</p>
+  <button id="light" type="button" disabled><span id="bar"></span><b id="lighttext">Setting up the desk</b></button>
+</main>
+
+<nav id="nav" aria-label="On the desk">
+  <a href="#games">Games</a><a href="#tools">Tools</a><a href="#about">About</a><a href="#contact">Contact</a>
+</nav>
+
+<section id="panel" aria-live="polite" hidden>
+  <div class="grip" aria-hidden="true"></div>
+  <div class="scroll">
+    <p id="kind"></p>
+    <h2 id="title" tabindex="-1"></h2>
+    <p id="text"></p>
+    <p id="made"></p>
+    <div id="links"></div>
+    <dl id="list"></dl>
+  </div>
+  <div class="foot">
+    <button id="prev" type="button">Previous</button>
+    <button id="close" type="button">Put it back</button>
+    <button id="next" type="button">Next</button>
+  </div>
+</section>
+
+<div id="label" aria-hidden="true"></div>
+<p id="hint" aria-hidden="true"></p>
+<div id="plain" hidden></div>
+<noscript><p class="nojs">This desk needs JavaScript. The <a href="https://aaronmecate.me/">classic site</a> works without it.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

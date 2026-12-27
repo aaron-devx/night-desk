@@ -1,0 +1,59 @@
+<!doctype html><meta charset=utf-8>
+<!-- Everything printed in the room: covers, cards, notebook, phone. Edit here, then run: npm run art -->
+<link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Instrument+Serif&family=Inter:wght@400..700&family=Nanum+Pen+Script&display=block">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#777;font-family:Inter;-webkit-font-smoothing:antialiased}
+.p{position:relative;overflow:hidden;margin:10px}
+/* covers */
+.cv{width:600px;height:840px;color:#fff}.cv>.a{position:absolute;inset:0;background-size:cover}
+.cv .band{position:absolute;inset:0 0 auto;height:62px;background:#d3281f;display:flex;align-items:center;justify-content:space-between;padding:0 24px;font:600 25px Inter;letter-spacing:-.01em}
+.cv .band svg{height:40px}
+.cv h1{margin:0;position:absolute}
+.cv p{margin:0;position:absolute;font:600 27px/1.2 'Barlow Condensed'}
+/* laptop bar */
+.bar{width:1280px;height:160px;background:#0c0b0f;color:#fff;display:flex;align-items:center;padding:0 44px;gap:28px}
+.bar img{width:96px;height:96px;border-radius:20px;object-fit:cover}.bar b{font:400 60px/1 'Instrument Serif';display:block}.bar span{font-size:25px;color:#b9b3c0;display:block;margin-top:8px}
+.bar i{margin-left:auto;font:600 27px Inter;background:#d3281f;border-radius:99px;padding:18px 34px}
+/* prints */
+.pr{background:#f4f1ea;padding:20px 20px 0;color:#1d1a18}.pr .im{background-size:cover;background-position:50% 0;width:100%}
+.pr b{display:block;font:400 62px/1 'Nanum Pen Script';padding:14px 6px 0}.pr small{display:block;font:400 37px/1 'Nanum Pen Script';color:#5c544d;padding:0 6px}
+.bl{background:#1f4d92;color:#e8f1ff;background-image:linear-gradient(#ffffff17 1px,#0000 1px),linear-gradient(90deg,#ffffff17 1px,#0000 1px);background-size:26px 26px}.bl small{color:#bcd3f7}
+.ix{background:#efe3bd;background-image:linear-gradient(#0000 47px,#7f9cc055 47px 49px);background-size:100% 49px;font:400 45px/49px 'Nanum Pen Script';color:#26304d;padding:0 30px}
+.ix h2{margin:0 -30px;padding:8px 30px 0;font:400 66px/82px 'Nanum Pen Script';color:#b3231b;border-bottom:3px solid #c5524a;height:98px;background:#efe3bd}
+/* notebook */
+.nb{width:1000px;height:1320px;background:#ece5d6;color:#23263a;font:400 58px/66px 'Nanum Pen Script';padding:104px 84px;background-image:radial-gradient(#6b6f8a55 2px,#0000 2.6px);background-size:33px 33px}
+.nb h1{font:400 136px/1 'Nanum Pen Script';margin:0 0 40px;color:#191a26}.nb p{margin:0 0 33px}.nb h3{font:400 74px/66px 'Nanum Pen Script';margin:0;color:#191a26}.nb .d{color:#6c6a70}.nb .r{color:#c1261d}
+/* polaroid */
+.po{width:480px;height:570px;background:#f7f5f0;padding:28px}.po div{width:424px;height:424px;background-size:cover}.po span{display:block;text-align:center;font:400 56px/84px 'Nanum Pen Script';color:#26263a}
+/* phone */
+.ph{width:640px;height:1340px;background:linear-gradient(170deg,#3a1210,#140b14 46%,#0b0c18);color:#fff;padding:92px 26px}
+.ph .n{display:flex;gap:22px;align-items:center;background:#ffffff24;border-radius:38px;padding:26px 26px;margin-top:18px}.ph .n svg{width:84px;height:84px;flex:none}
+.ph .n b{font-size:33px;font-weight:650;display:block}.ph .n span{font-size:28px;color:#e4dce2;display:block;margin-top:2px}
+.sticky{width:420px;height:420px;background:#f0d774;color:#33291a;font:400 74px/70px 'Nanum Pen Script';padding:56px 40px}
+</style>
+<svg width=0 height=0 style="position:absolute"><symbol id=cat viewBox="0 0 100 80"><path fill="currentColor" d="M14 6l19 13q17-5 34 0L86 6l3 38q-5 32-39 32T11 44z"/><circle cx=35 cy=43 r=8 fill="#d3281f"/><circle cx=65 cy=43 r=8 fill="#d3281f"/></symbol></svg>
+<div class='p cv' id=cover_twentyone><div class=a style='background:url(art/twentyone.webp) 0 0/600px 840px'></div><div class=a style='background:linear-gradient(#0000 52%,#060504e8 84%)'></div><h1 style="left:32px;bottom:84px;font:italic 800 142px/.82 'Barlow Condensed';letter-spacing:-.02em;white-space:nowrap">Twenty-<br>One</h1><p style='left:38px;bottom:36px;color:#ff5a4d'>1v1 card duel</p><div class=band><span>Plays in your browser</span><svg viewBox='0 0 100 80'><use href='#cat'/></svg></div></div>
+<div class='p cv' id=cover_hexfront><div class=a style='background:url(art/hexfront.jpg) 0 34px/600px 840px'></div><div class=a style='background:linear-gradient(#0000 54%,#07102ee6 78%,#07102ef8)'></div><h1 style="left:32px;bottom:80px;font:italic 800 150px/.86 'Barlow Condensed';letter-spacing:-.02em">HexFront</h1><p style='left:40px;bottom:36px;color:#7fb4ff'>3v3 hex strategy</p><div class=band><span>Plays in your browser</span><svg viewBox='0 0 100 80'><use href='#cat'/></svg></div></div>
+<div class='p cv' id=cover_horizons><div class=a style='background:url(art/horizons_bg.webp) 0 0/601px 840px;filter:saturate(1.1)'></div><div class=a style='background:url(art/brisa.webp) 50% 62px/624px auto no-repeat'></div><div class=a style='background:linear-gradient(#0000 58%,#120a2af2 86%)'></div><img src='art/horizons_logo.webp' style='position:absolute;left:26px;bottom:72px;width:548px'><p style='left:0;right:0;text-align:center;bottom:28px;color:#f6cf7a'>Offline party action RPG</p><div class=band><span>Plays in your browser</span><svg viewBox='0 0 100 80'><use href='#cat'/></svg></div></div>
+<div class='p cv' id=cover_pawshrine><div class=a style='background:#c9243f url(art/fox.webp) 50% 100%/690px auto no-repeat'></div><div class=a style='background:linear-gradient(#b5173a 16%,#0000 40%)'></div><h1 style="left:0;right:0;text-align:center;top:84px;font:800 104px/.95 'Baloo 2';text-shadow:0 7px 0 #7d1030">Paw Shrine</h1><p style='left:0;right:0;text-align:center;bottom:26px;font-size:32px'>Merge tower defense</p><div class=band><span>Plays in your browser</span><svg viewBox='0 0 100 80'><use href='#cat'/></svg></div></div>
+<div class='p bar' id=bar_twentyone><img src='art/icon_twentyone.webp'><div><b>Twenty-One</b><span>Draw a card. Keep your nerve. Don’t go over 21.</span></div><i>Play</i></div>
+<div class='p bar' id=bar_hexfront><img src='art/icon_hexfront.webp'><div><b>HexFront</b><span>Build your base. Hold your lane. Destroy all three red Cores.</span></div><i>Play</i></div>
+<div class='p bar' id=bar_horizons><img src='art/icon_horizons.webp'><div><b>Horizons</b><span>Hold the last chain. Call the crew. Learn when to let go.</span></div><i>Play</i></div>
+<div class='p bar' id=bar_pawshrine><img src='art/icon_pawshrine.webp'><div><b>Paw Shrine</b><span>Merge animal guardians. Stop the worms. Protect the shrine.</span></div><i>Play</i></div>
+<div class='p pr ' id=card_gatemcp style='width:700px;height:565px'><div class=im style='height:420px;background-image:url(art/gate-mcp.webp);'></div><b>Gate-MCP</b><small>89% smaller tool payloads</small></div>
+<div class='p pr ' id=card_kursoko style='width:640px;height:525px'><div class=im style='height:380px;background-image:url(art/kursoko.webp);'></div><b>KursoKo</b><small>240 campuses, 301 scholarships</small></div>
+<div class='p pr bl' id=card_erd style='width:680px;height:555px'><div class=im style='height:410px;background-image:url(art/erd-visualizer.webp);'></div><b>ERD Visualizer</b><small>over 1,000 installs</small></div>
+<div class='p pr ' id=card_telic style='width:640px;height:485px'><div class=im style='height:340px;background-image:url(art/telic.webp);'></div><b>Telic</b><small>reports only what it can prove</small></div>
+<div class='p pr ' id=card_deepsight style='width:640px;height:495px'><div class=im style='height:350px;background-image:url(art/deepsight.webp);'></div><b>DeepSight</b><small>writes the tests, then runs them</small></div>
+<div class='p pr ' id=card_specter style='width:660px;height:517px'><div class=im style='height:372px;background-image:url(art/specter.webp);'></div><b>Specter</b><small>tells you when a Page posts</small></div>
+<div class='p pr ' id=card_nocturnette style='width:720px;height:435px'><div class=im style='height:290px;background-image:url(art/nocturnette.webp);background-position:0 50%'></div><b>Nocturnette</b><small>a skill that draws story reels</small></div>
+<div class="p ix" id=card_more style="width:560px;height:590px"><h2>19 more</h2>Careero, QC Navigo,<br>SeismoPH, Inkbeat, Flow,<br>Ever, FaceWatch, JupiterAi,<br>SentiMail, Duke Toolbox,<br>AlgoTrading, a quiz maker,<br>an expense bot, a library<br>for my university…<br><u style="color:#b3231b;text-decoration-thickness:3px;text-underline-offset:6px">all on the classic site</u></div>
+<div class="p nb" id=page_left><h1>hi, I’m Aaron</h1><p>I’m a full-stack developer in Quezon City. I build web apps, and I like taking the boring, repetitive parts of a job off people’s plates.</p><p>Lately that means MCP tools for AI coding assistants. And after hours, games.</p><p>I care about things that keep working after handover.</p></div>
+<div class="p nb" id=page_right><h3>Elite Translations</h3><p>software development intern<br><span class=d>Sep 2026 to now, Pasig</span></p><h3>Independent developer</h3><p>web apps, n8n automations,<br>open-source tools<br><span class=d>2025 to now, remote</span></p><h3>Quezon City University</h3><p>BS Information Technology<br><span class=d>2023 to now</span></p><p class=r style="font-size:92px;line-height:1.1;margin-top:60px;transform:rotate(-3deg);position:relative;display:inline-block">open to work<svg viewBox="0 0 400 120" preserveAspectRatio="none" style="position:absolute;left:-62px;top:-26px;width:500px;height:160px" fill=none stroke="#c1261d" stroke-width=5 stroke-linecap=round><path d="M40 78C10 30 130 6 230 10s170 34 150 66-150 40-250 32S16 86 60 40"/></svg></p></div>
+<div class="p po" id=polaroid><div style="background-image:url(art/profile.webp)"></div><span>aaron, QC</span></div>
+<div class="p ph" id=phone><div style="height:330px"></div>
+<div class=n><svg viewBox="0 0 24 24"><rect width=24 height=24 rx=6 fill="#fff"/><path transform="translate(3.6 3.6) scale(.7)" fill="#111" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2 0 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg><div><b>GitHub</b><span>aaron-devx</span></div></div>
+<div class=n><svg viewBox="0 0 24 24"><rect width=24 height=24 rx=6 fill="#0a66c2"/><path fill="#fff" d="M6 9.6h2.6V18H6zM7.3 5.6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3M10.2 9.6h2.5v1.2c.4-.7 1.2-1.4 2.6-1.4 2.7 0 3.1 1.8 3.1 4V18h-2.6v-4.1c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V18h-2.6z"/></svg><div><b>LinkedIn</b><span>Aaron Mecate</span></div></div>
+<div class=n><svg viewBox="0 0 24 24"><rect width=24 height=24 rx=6 fill="#d3281f"/><path fill="none" stroke="#fff" stroke-width=1.6 stroke-linejoin=round d="M5 7.5h14v9.5H5zM5 8l7 5.4L19 8"/></svg><div><b>Email</b><span>mecate.aaron.falla@gmail.com</span></div></div>
+</div>
+<div class="p sticky" id=sticky>buy cat food<br>(again)</div>

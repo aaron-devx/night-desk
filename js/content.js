@@ -1,0 +1,95 @@
+// Every word and link the site shows. Edit here, nothing else needs to change.
+export const classic = 'https://aaronmecate.me/';
+export const me = {
+  email: 'mecate.aaron.falla@gmail.com',
+  github: 'https://github.com/aaron-devx',
+  linkedin: 'https://www.linkedin.com/in/aaronmecate',
+};
+
+export const games = [
+  { id: 'twentyone', title: 'Twenty-One', kind: '1v1 card duel, in 3D', light: 0xff5a44,
+    text: 'A first-person card duel in a dark room. You and a rival draw from one shared deck, and the loser faces the machine hanging over the table. The deck has a single card of each number from 1 to 11, plus 25 trump cards to bend the rules.',
+    made: 'Made with three.js and plain JavaScript. Works offline, also as an Android app.',
+    links: [['Play it', 'https://aaron-devx.github.io/twenty-one/'], ['See the code', 'https://github.com/aaron-devx/twenty-one']] },
+  { id: 'hexfront', title: 'HexFront', kind: '3v3 real-time strategy, in 3D', light: 0x5aa0ff,
+    text: 'Earn with farms, oil and gold, build an army, and attack with two allied commanders until all three red Cores fall. There are 80 story missions, each on its own map, and 50 skins.',
+    made: 'Made with three.js. Works offline, also as an Android app.',
+    links: [['Play it', 'https://aaron-devx.github.io/hexfront/'], ['See the code', 'https://github.com/aaron-devx/hexfront']] },
+  { id: 'horizons', title: 'Horizons', kind: 'Offline party action RPG', light: 0xa98cff,
+    text: 'Four heroes fight at once on floating islands held by great chains. You decide where they stand, which way they face and when to use their skills. New crew members come from the Lantern, and nothing costs real money.',
+    made: 'Runs on Android, iPhone and in the browser. Works offline.',
+    links: [['Play it', 'https://aaron-devx.github.io/horizons/'], ['See the code', 'https://github.com/aaron-devx/horizons']] },
+  { id: 'pawshrine', title: 'Paw Shrine', kind: 'Merge tower defense', light: 0x9be36a,
+    text: 'Open capsules, merge equal animals and mutate the strongest ones to stop the worms before they reach the shrine. It plays with one thumb, with 48 guardians, 76 mutations and 150 stages.',
+    made: 'Drawn with Canvas 2D. Works offline, also as an Android app.',
+    links: [['Play it', 'https://aaron-devx.github.io/paw-shrine/'], ['See the code', 'https://github.com/aaron-devx/paw-shrine']] },
+];
+
+export const tools = [
+  { id: 'gatemcp', title: 'Gate-MCP', kind: 'Local MCP server',
+    text: 'Sits between your editor’s AI assistant and your codebase. It trims tool lists, file reads and big JSON results, and caches anything that hasn’t changed. On its React monorepo benchmark of 2,080 files it cut tool payloads by 89% while keeping 99.1% symbol recall.',
+    made: 'Made with TypeScript, Node.js and MCP.',
+    links: [['Open the site', 'https://gate-mcp-site.vercel.app/'], ['See the code', 'https://github.com/aaron-devx/Gate-MCP']] },
+  { id: 'kursoko', title: 'KursoKo', kind: 'Career assessment',
+    text: 'A free 10-minute interest test that recommends careers, Philippine universities and scholarships, with no sign-up. It covers 240 campuses and 301 scholarships.',
+    made: 'Made with React, TypeScript and Tailwind CSS.',
+    links: [['Try it', 'https://kurso-ko.vercel.app/'], ['See the code', 'https://github.com/aaron-devx/KursoKo']] },
+  { id: 'erd', title: 'ERD Visualizer', kind: 'VS Code extension',
+    text: 'Reads your schema file and draws the diagram inside VS Code. It understands PostgreSQL, MySQL, SQLite, SQL Server and JSON schemas, and nothing leaves your machine. Over a thousand installs so far.',
+    made: 'Made with TypeScript and the VS Code API.',
+    links: [['Get it', 'https://marketplace.visualstudio.com/items?itemName=dukeabaddon.erd-visualizer'], ['See the code', 'https://github.com/aaron-devx/ERD-Visualizer']] },
+  { id: 'telic', title: 'Telic', kind: 'Planning tool for AI agents',
+    text: 'Turns a rough request into a scoped plan with clear permissions. While the agent works it keeps a local ledger of what was done, and the final report can only claim what that evidence backs up.',
+    made: 'Made with TypeScript, Node.js and MCP.',
+    links: [['Open the site', 'https://telic-web-seven.vercel.app'], ['See the code', 'https://github.com/aaron-devx/Telic']] },
+  { id: 'deepsight', title: 'DeepSight', kind: 'MCP server for testing',
+    text: 'Scans your app’s routes, drafts a test plan, writes the Playwright tests and runs them. You get a report and a ready-to-paste fix brief for anything that failed.',
+    made: 'Made with TypeScript, Playwright and MCP.',
+    links: [['See the code', 'https://github.com/aaron-devx/DeepSight']] },
+  { id: 'specter', title: 'Specter', kind: 'Page monitor',
+    text: 'Watches public Facebook Pages and tells you when a new post lands. It tries a fast request first, falls back to a real browser when a page needs it, and never alerts twice for the same post.',
+    made: 'Made with Node.js, SQLite and webhooks.',
+    links: [['See the code', 'https://github.com/aaron-devx/specter']] },
+  { id: 'nocturnette', title: 'Nocturnette', kind: 'Claude skill',
+    text: 'Describe someone, write a story, and get a finished vertical reel with voice, captions and sound. Everything is drawn on your own computer, with no image generator.',
+    made: 'Made with Python, runs in Claude Code.',
+    links: [['See the code', 'https://github.com/aaron-devx/nocturnette']] },
+  { id: 'more', title: '19 more projects', kind: 'Everything else on the board',
+    list: [
+      ['Careero', 'ranks 923 careers from 30 picture questions', 'https://careero-psi.vercel.app/'],
+      ['QC Navigo', 'transit app for Quezon City commuters', 'https://qc-navigo.vercel.app/'],
+      ['SeismoPH', 'live map of Philippine earthquakes', 'https://github.com/aaron-devx/earthph'],
+      ['Inkbeat', 'turns scribbles into music loops', 'https://inkbeat.vercel.app/'],
+      ['Wayground Quiz Generator', 'turns a file into a ready quiz', 'https://github.com/aaron-devx/wayground-quizz-generator'],
+      ['Marketplace Smart Filter Bot', 'sends only clean listings to Telegram', 'https://github.com/aaron-devx/facebook-marketplace-smart-filter-bot'],
+      ['The Ancient Magus’ Bride', 'fan-made web experience', 'https://the-whispering-forest.vercel.app/'],
+      ['Duke Toolbox', 'Windows launcher in pure batch', 'https://github.com/aaron-devx/duke-toolbox-suite'],
+      ['Barangay Health Center', 'clinic dashboard with demo data', 'https://barangay-health-center-management.vercel.app/'],
+      ['QCU Digital Library', 'led a team of 13'], ['Internship Hours Automation', 'Telegram to weekly report'],
+      ['JupiterAi', 'practice interviews with an AI coach'], ['Expense Tracker', 'logs spending from plain chat'],
+      ['Ever', 'daily notes that become a book'], ['Flow', 'browser looper with 45 templates'],
+      ['FaceWatch', 'face recognition on the phone itself'], ['AlgoTrading', 'strategies tested, and rejected, honestly'],
+      ['SentiMail', 'warns about risky email links'], ['Barangay Profiling', 'resident records, team project'],
+    ],
+    links: [['See them on the classic site', classic]] },
+];
+
+export const about = {
+  id: 'about', title: 'Aaron Mecate', kind: 'Full-stack and automation developer, Quezon City',
+  text: 'I build websites and automations that give small teams their hours back. After hours I make games.',
+  list: [
+    ['Elite Translations', 'Software development intern since September 2026. After-hours client intake with Kommo CRM salesbots and AI routing, and testing for the internal project tracker.'],
+    ['Independent developer', 'Since 2025. Web apps, n8n automations and open-source tools.'],
+    ['Quezon City University', 'BS Information Technology, since 2023.'],
+    ['Works with', 'React, TypeScript, Next.js, Node.js, Python, Flutter, n8n, Zapier, MCP, Supabase, PostgreSQL, Docker.'],
+  ],
+  links: [['Say hello', '#contact'], ['LinkedIn', me.linkedin]],
+};
+
+export const contact = {
+  id: 'contact', title: 'Say hello', kind: 'Open to work',
+  text: 'If you have a process that eats your week, I’d like to hear about it.',
+  list: [['Email', me.email, 'mailto:' + me.email], ['GitHub', 'aaron-devx', me.github], ['LinkedIn', 'Aaron Mecate', me.linkedin]],
+  copy: me.email,
+  links: [['Email me', 'mailto:' + me.email]],
+};

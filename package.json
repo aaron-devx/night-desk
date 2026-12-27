@@ -1,0 +1,21 @@
+{
+  "name": "night-desk",
+  "version": "2.0.0",
+  "description": "Aaron Mecate's portfolio, set on a desk at night, in 3D.",
+  "private": true,
+  "type": "module",
+  "author": "Aaron Mecate",
+  "homepage": "https://aaron-devx.github.io/night-desk/",
+  "scripts": {
+    "start": "node tests/serve.mjs",
+    "test": "node tests/check.mjs",
+    "art": "node tools/print.mjs",
+    "lib": "esbuild tools/three.js --bundle --minify --format=esm --outfile=lib/three.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.56.0",
+    "sharp": "^0.34.0",
+    "three": "^0.186.1"
+  }
+}
